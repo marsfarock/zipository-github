@@ -1,0 +1,10 @@
+{
+  "name": "Zipository GitHub",
+  "short_name": "Zipository",
+  "description": "All-in-one mobile ZIP-to-GitHub uploader, repo creator, Smart Diff sync, CI/CD monitor & release manager.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060914",
+  "theme_color": "#070b18",
+  "icons": []
+}
