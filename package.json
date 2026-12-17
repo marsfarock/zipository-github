@@ -1,7 +1,7 @@
 {
   "name": "zipository-github",
-  "version": "1.0.0",
-  "description": "Zipository GitHub — All-in-One Mobile ZIP to GitHub, Smart Diff, CI/CD & Release Suite",
+  "version": "2.0.0",
+  "description": "Zipository GitHub v2 — All-in-One Mobile Build & Deploy Suite",
   "private": true,
   "scripts": {
     "cap:add:android": "npx cap add android",

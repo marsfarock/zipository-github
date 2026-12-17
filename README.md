@@ -1,11 +1,11 @@
-# Zipository GitHub (Web + Android APK)
+# Zipository GitHub v2 (Web PWA + Android APK)
 
-All-in-one, zero-backend mobile suite to push ZIP archives to GitHub in a single atomic commit—featuring Smart Diff sync, Public/Private repo creation, Pre-flight validation, live CI/CD monitoring, Auto-Pruning, and 4 languages (FA, EN, ZH, ES).
+Zero-backend mobile build & deploy suite for AI app builders and smartphone developers.
 
-## Automatic Android APK Build (GitHub Actions)
-1. Upload all files in this archive to the **root** of your GitHub repository.
-   *(Note: Ensure `.github/workflows/build-apk.yml` is uploaded. If uploading via PAT, enable the `workflow` scope.)*
-2. Go to the **Actions** tab in your GitHub repository.
-3. The **Build Android APK** workflow will run automatically on push (or click **Run workflow** manually).
-4. Once finished (green checkmark), open the workflow run and download **`Zipository-GitHub-APK`** under **Artifacts**.
-5. Extract the downloaded artifact and install `app-debug.apk` on your Android phone.
+## Highlights
+- **Anti-Rate-Limit & Auto-Resume Engine:** Safely pushes 300+ files with smart batching and automatic countdown recovery.
+- **Smart Diff & Pre-flight Validation:** Computes local Git SHA-1 hashes and checks JSON/YAML syntax before pushing.
+- **Live CI/CD, AI Debug Prompt & In-App APK Downloader:** Inspect failed steps, copy ready-made AI prompts, and extract/download APKs directly inside the app.
+- **Beginner-Friendly Progressive UI:** Clean 4-tab layout, interactive tour, pulsing Token Assistant with security explanation, and `(i)` help buttons on every option.
+- **Pro Tools (Expandable):** 1-Tap GitHub Pages, 1-Tap Android Capacitorizer, Quick In-App File Editor, 1-Tap Rollback, Auto App Icon Generator, Encrypted Secrets Manager, and Project Presets.
+- **Custom App Icon Included:** Ready for both PWA (`www/icons/`) and Android APK (`android-icons/`).

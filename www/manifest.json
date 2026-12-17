@@ -1,10 +1,23 @@
 {
   "name": "Zipository GitHub",
   "short_name": "Zipository",
-  "description": "All-in-one mobile ZIP-to-GitHub uploader, repo creator, Smart Diff sync, CI/CD monitor & release manager.",
+  "description": "All-in-one mobile ZIP-to-GitHub uploader, Anti-Rate-Limit sync, CI/CD AI analyzer, APK downloader & release suite.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#060914",
-  "theme_color": "#070b18",
-  "icons": []
+  "theme_color": "#060914",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
